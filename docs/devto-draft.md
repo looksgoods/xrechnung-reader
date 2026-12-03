@@ -11,7 +11,7 @@ From January 2027 many German businesses have to send B2B invoices as e-invoices
 
 We run a small German site with free tools for shop owners, and one of them is an e-invoice viewer. The rule we set ourselves: **the invoice never leaves the user's browser.** Invoices contain IBANs, customer names and prices; there is no good reason to upload them anywhere just to display them.
 
-This post shows how that works, and the parser is now open source: [`xrechnung-reader`](https://github.com/OWNER/xrechnung-reader) (MIT, one file, no dependencies in the browser).
+This post shows how that works, and the parser is now open source: [`xrechnung-reader`](https://github.com/looksgoods/xrechnung-reader) (MIT, one file, no dependencies in the browser).
 
 ## Two syntaxes, one data model
 
@@ -95,7 +95,7 @@ npx xrechnung-reader invoice.pdf
 
 ## Try it
 
-- Library: [github.com/OWNER/xrechnung-reader](https://github.com/OWNER/xrechnung-reader) · `npm i xrechnung-reader`
+- Library: [github.com/looksgoods/xrechnung-reader](https://github.com/looksgoods/xrechnung-reader) · `npm i xrechnung-reader`
 - Web viewer (German, no upload): [looksgoods.de/e-rechnung-viewer](https://looksgoods.de/e-rechnung-viewer/)
 
 Issues and pull requests with real-world invoices that break it are very welcome (please anonymize them first).
