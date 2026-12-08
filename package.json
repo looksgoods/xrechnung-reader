@@ -35,6 +35,13 @@
     "LICENSE"
   ],
   "homepage": "https://looksgoods.de/e-rechnung-viewer/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/looksgoods/xrechnung-reader.git"
+  },
+  "bugs": {
+    "url": "https://github.com/looksgoods/xrechnung-reader/issues"
+  },
   "engines": {
     "node": ">=18"
   }
